@@ -1,0 +1,2 @@
+# Preserve whitespace inside vendored generated-document templates.
+skills/ui-ux-pro-max/scripts/design_system.py -whitespace

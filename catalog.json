@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "idea-definition",
+      "description": "Turn rough product ideas or voice-note concepts into a short product brief. Use for unclear product scope, MVP definition, or a batched requirements interview.",
+      "sources": [
+        "idea-refine",
+        "interview-me",
+        "spec-driven-development"
+      ]
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "description": "Break a substantial feature into ordered, independently copyable tasks with acceptance criteria. Use for multi-session work or unclear implementation order; skip obvious small fixes.",
+      "sources": [
+        "planning-and-task-breakdown"
+      ]
+    },
+    {
+      "name": "incremental-implementation",
+      "description": "Implement an approved feature or prototype in small usable slices. Use for multi-file behavior changes or continuing a task plan, without requiring a full lifecycle for small edits.",
+      "sources": [
+        "incremental-implementation",
+        "test-driven-development"
+      ]
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "description": "Verify or debug a web UI in a real browser using available browser control and DevTools capabilities. Use for rendering, interaction, console, network, or measured performance issues.",
+      "sources": [
+        "browser-testing-with-devtools"
+      ]
+    },
+    {
+      "name": "code-review-and-quality",
+      "description": "Review a diff or pull request for practical defects and maintainability. Use when review is requested or a substantial change needs review; separate blockers from suggestions.",
+      "sources": [
+        "code-review-and-quality"
+      ]
+    },
+    {
+      "name": "code-simplification",
+      "description": "Simplify working code without changing observable behavior. Use for requested refactors, unnecessary layers, duplication, or difficult control flow; avoid unrelated cleanup.",
+      "sources": [
+        "code-simplification"
+      ]
+    },
+    {
+      "name": "context-and-handoff",
+      "description": "Prepare focused context, concise documentation, decisions, or a session handoff. Use when resuming work, documenting a meaningful choice, or handing a project to another session.",
+      "sources": [
+        "context-engineering",
+        "documentation-and-adrs"
+      ]
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "description": "Organize branches, worktrees, commits, pushes, and releases without disturbing unrelated changes. Use for Git operations, concurrent work, PR preparation, or versioning.",
+      "sources": [
+        "git-workflow-and-versioning"
+      ]
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "description": "Implement accessible web, mobile, or desktop interfaces with platform-appropriate behavior. Use for layouts, components, navigation, responsive UI, or frontend state; pair design decisions with UI/UX Pro Max when available.",
+      "sources": [
+        "frontend-ui-engineering"
+      ]
+    },
+    {
+      "name": "api-and-interface-design",
+      "description": "Design or change API contracts, typed boundaries, validation, errors, and retry behavior. Use for endpoints, provider integrations, or public/module interfaces.",
+      "sources": [
+        "api-and-interface-design",
+        "source-driven-development"
+      ]
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "description": "Add or repair the smallest useful automated checks or deployment workflow. Use for CI failures, GitHub Actions, repeatable verification, or deployment automation.",
+      "sources": [
+        "ci-cd-and-automation",
+        "shipping-and-launch",
+        "observability-and-instrumentation"
+      ]
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "description": "Diagnose a failing test, UI bug, API error, or environment failure using a reproducible scenario. Use to isolate root causes and verify a scoped fix.",
+      "sources": [
+        "debugging-and-error-recovery"
+      ]
+    },
+    {
+      "name": "project-context-setup",
+      "description": "Set up or repair project guidance and documentation, including root and nested AGENTS.md files. Use when onboarding a repository to AI sessions or clarifying folder-specific commands and boundaries.",
+      "sources": [
+        "context-engineering",
+        "documentation-and-adrs"
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "Existing UI/UX Pro Max design intelligence, bundled from the local installation.",
+      "sources": [
+        "local-ui-ux-pro-max"
+      ]
+    }
+  ],
+  "profiles": {
+    "starter": [
+      "idea-definition",
+      "planning-and-task-breakdown",
+      "incremental-implementation",
+      "browser-testing-with-devtools",
+      "context-and-handoff",
+      "project-context-setup"
+    ],
+    "web": [
+      "idea-definition",
+      "planning-and-task-breakdown",
+      "incremental-implementation",
+      "browser-testing-with-devtools",
+      "context-and-handoff",
+      "project-context-setup",
+      "frontend-ui-engineering",
+      "ui-ux-pro-max",
+      "api-and-interface-design",
+      "git-workflow-and-versioning"
+    ],
+    "mobile": [
+      "idea-definition",
+      "planning-and-task-breakdown",
+      "incremental-implementation",
+      "browser-testing-with-devtools",
+      "context-and-handoff",
+      "project-context-setup",
+      "frontend-ui-engineering",
+      "ui-ux-pro-max",
+      "api-and-interface-design",
+      "git-workflow-and-versioning"
+    ],
+    "full": [
+      "idea-definition",
+      "planning-and-task-breakdown",
+      "incremental-implementation",
+      "browser-testing-with-devtools",
+      "code-review-and-quality",
+      "code-simplification",
+      "context-and-handoff",
+      "git-workflow-and-versioning",
+      "frontend-ui-engineering",
+      "api-and-interface-design",
+      "ci-cd-and-automation",
+      "debugging-and-error-recovery",
+      "project-context-setup",
+      "ui-ux-pro-max"
+    ]
+  }
+}
