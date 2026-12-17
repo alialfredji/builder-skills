@@ -1,10 +1,17 @@
 # Builder Skills
-Ali's private, lightweight product-development workflow library. Build the smallest useful prototype; deepen checks for maintained products and consequential changes.
 
-## Start here
-Install the starter into an actual project from this checkout. Preview first, then apply:
+A small library of product-development skills for AI coding agents (Codex, Claude Code).
+
+- For people who build prototypes and small products with an agent and want light, repeatable steps.
+- Build the smallest useful prototype first. Add deeper checks for maintained products and risky changes.
+- 14 skills, adapted from Addy Osmani's agent-skills plus a copy of UI/UX Pro Max.
+
+## Quick start
+Install the starter into a real project from a checkout of this repo. Preview first, then apply:
 
 ```sh
+git clone https://github.com/alialfredji/builder-skills.git
+cd builder-skills
 python3 scripts/install.py --project /absolute/path/to/project --profile starter
 python3 scripts/install.py --project /absolute/path/to/project --profile starter --apply
 ```
@@ -49,4 +56,7 @@ python3 -m unittest discover -s tests -v
 Package validation and installer tests do not prove agent decision quality or automatic skill routing. See [validation status](docs/validation.md) for the evidence actually obtained. No benchmark claim is made.
 
 ## Sources
-Adapted from [Addy Osmani's agent-skills](https://github.com/addyosmani/agent-skills), with a snapshot of the existing [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) installation. Attribution, exact source commit, and local snapshot hashes are in [NOTICE.md](NOTICE.md) and [provenance.json](provenance.json). Private repository visibility is independent of the preserved MIT licenses.
+Adapted from [Addy Osmani's agent-skills](https://github.com/addyosmani/agent-skills), with a snapshot of the existing [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) installation. Attribution, exact source commit, and local snapshot hashes are in [NOTICE.md](NOTICE.md) and [provenance.json](provenance.json).
+
+## License
+MIT. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
